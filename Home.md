@@ -23,3 +23,21 @@ Using what we have learned in this class (ECE 4180) we decided to recreate a vid
 Touch Keypad:
 
 ![](https://user-images.githubusercontent.com/106123387/235041127-fc591121-fac7-4972-bc56-24708e69dccc.png)
+
+uSD Card Reader:
+
+https://user-images.githubusercontent.com/106123387/235042105-470a9188-eca0-4327-b64b-017e948e7863.png
+
+uLCD:
+
+https://user-images.githubusercontent.com/106123387/235042212-df32e6d5-7af4-421f-9d3f-46e28db2dd97.png
+
+Analog Joystick:
+
+https://user-images.githubusercontent.com/106123387/235042269-11a1fbac-a8c7-4f25-8669-40f1ed188b76.png
+
+Class D Audio Amplifier:
+
+https://user-images.githubusercontent.com/106123387/235042476-e022700e-5b29-40f5-bbeb-d6a7a35c7610.png
+
+
